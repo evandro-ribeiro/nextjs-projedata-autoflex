@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "name": "Madeira de Carvalho",
+    "stockQuantity": 150
+  },
+  {
+    "id": 2,
+    "name": "Aço Inoxidável",
+    "stockQuantity": 500
+  }
+]
