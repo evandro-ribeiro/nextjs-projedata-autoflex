@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "name": "Mesa de Jantar",
+    "price": 450.00,
+    "compositions": [
+      {
+        "rawMaterialId": 1,
+        "rawMaterialName": "Madeira de Carvalho",
+        "requiredQuantity": 4
+      },
+      {
+        "rawMaterialId": 2,
+        "rawMaterialName": "Aço Inoxidável",
+        "requiredQuantity": 2
+      }
+    ]
+  }
+]
