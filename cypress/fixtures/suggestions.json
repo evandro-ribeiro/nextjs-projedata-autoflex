@@ -1,0 +1,15 @@
+{
+  "suggestions": [
+    {
+      "productName": "Produto Premium A",
+      "quantityToProduce": 15,
+      "unitPrice": 120.50
+    },
+    {
+      "productName": "Produto Standard B",
+      "quantityToProduce": 30,
+      "unitPrice": 45.00
+    }
+  ],
+  "totalValue": 3157.50
+}
